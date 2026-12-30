@@ -1,0 +1,7 @@
+# Ignorar archivos multimedia pesados (videos y audios)
+*.mp4
+*.mp3
+*.m4a
+*.wav
+.ipynb_checkpoints/
+__pycache__/
