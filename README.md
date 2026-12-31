@@ -31,3 +31,13 @@ Haz clic en **Open in Colab** junto a cada módulo para abrir el cuaderno direct
 | **Proyecto P-14** | Proyecto P-14: Pronóstico de Series Temporales con Redes LSTM | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AcademiaDS-EC/curso-ciencia-datos/blob/main/Proyectos/P14_Series_Temporales_LSTM/P14_LSTM_Pronostico.ipynb) |
 | **Proyecto P-15 (Reto Autónomo)** | Proyecto P-15 (Reto Autónomo): Clasificación, Localización y Detección de Objetos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AcademiaDS-EC/curso-ciencia-datos/blob/main/Proyectos/P15_Vision_Artificial_Autonomo/P15_Reto_Autonomo_CNN.ipynb) |
 | **Proyecto Final P-16** | Proyecto Final P-16: Aplicación con LLMs, Arquitectura RAG y Base de Datos Vectorial | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AcademiaDS-EC/curso-ciencia-datos/blob/main/Proyectos/P16_Proyecto_Final_LLM_RAG/P16_Sistema_RAG_VectorDB.ipynb) |
+
+
+## Temas Sugeridos para Investigar por tu Cuenta (Mini Curso Python)
+Para consolidar tu autonomía, elige al menos **dos** de estos temas, pídele ejemplos comentados a Gemini/ChatGPT y pruébalos en Google Colab:
+1. **Comprensión de listas (*List Comprehensions*):** Cómo crear y filtrar listas en una sola línea limpia.
+2. **Manejo de errores (`try / except`):** Cómo evitar que un programa se detenga cuando recibe un dato inesperado.
+3. **Métodos avanzados de cadenas (`split`, `strip`, `replace`, `lower`):** Limpieza de texto antes de analizar datos.
+4. **Funciones `lambda`, `map` y `filter`:** Funciones rápidas de una línea aplicadas sobre colecciones.
+5. **Lectura y escritura de archivos JSON con el módulo nativo `json`:** Cómo guardar y cargar diccionarios en disco.
+6. **Documentación oficial de Python:** Consulta [docs.python.org/es/3/tutorial/](https://python.org) sin costo.
