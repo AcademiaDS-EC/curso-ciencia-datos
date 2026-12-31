@@ -5,3 +5,5 @@
 *.wav
 .ipynb_checkpoints/
 __pycache__/
+# Ignorar portadas PNG de los mini cursos (ya están renderizadas en los videos)
+00_Mini_Cursos/**/*.png
