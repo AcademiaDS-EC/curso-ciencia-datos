@@ -1,0 +1,14 @@
+[DOC-01 | SRI - Régimen RIMPE Negocio Popular]
+Pertenecen al Régimen RIMPE Negocio Popular las personas naturales con ingresos brutos anuales de hasta USD 20,000 al 31 de diciembre del año anterior. Emiten notas de venta preimpresas y pagan una cuota fija anual de USD 60 según la tabla progresiva vigente, sin obligación de declarar IVA mensual.
+
+[DOC-02 | SRI - Régimen RIMPE Emprendedor]
+Comprende a personas naturales y sociedades con ingresos brutos anuales superiores a USD 20,000 y hasta USD 300,000. Están obligados a emitir comprobantes electrónicos (facturas), llevar registro de ingresos y gastos, y declarar IVA de forma semestral o mensual según su actividad económica.
+
+[DOC-03 | LOPDP - Principio de Minimización y Finalidad (Art. 10)]
+La Ley Orgánica de Protección de Datos Personales (LOPDP) de Ecuador establece que los datos personales deben ser pertinentes y limitados a lo estrictamente necesario para la finalidad explícita para la cual fueron recolectados. Está prohibido tratar datos biométricos o faciales sin consentimiento explícito, informado y verificable del titular.
+
+[DOC-04 | LOPDP - Derechos ARCO y Portabilidad]
+Todo titular de datos personales en Ecuador tiene derecho de Acceso, Rectificación y Actualización, Eliminación, Oposición y Portabilidad de sus datos ante el responsable del tratamiento, quien debe responder en un plazo máximo de 15 días.
+
+[DOC-05 | LOPDP - Datos Biométricos y Seguridad (Art. 25 y 37)]
+Las plantillas biométricas faciales y huellas dactilares se consideran categorías especiales de datos personales. Su almacenamiento exige cifrado robusto, evaluación de impacto de protección de datos y anonimización o uso de identidades sintéticas en entornos de prueba y entrenamiento de modelos de IA.
